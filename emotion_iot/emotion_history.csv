@@ -1,0 +1,29 @@
+Timestamp,Emotion,Confidence,Lighting,Fan Speed,Music
+2026-04-21 23:38:29,Neutral,52.1,Standard,Medium (40%),None (Paused)
+2026-04-21 23:38:37,Sad,87.0,Dim Cool,Low (20%),Calm / Slow
+2026-04-21 23:38:43,Neutral,51.3,Standard,Medium (40%),None (Paused)
+2026-04-21 23:38:56,Sad,84.7,Dim Cool,Low (20%),Calm / Slow
+2026-04-21 23:39:00,Neutral,46.5,Standard,Medium (40%),None (Paused)
+2026-04-21 23:39:02,Sad,91.7,Dim Cool,Low (20%),Calm / Slow
+2026-04-21 23:39:06,Neutral,43.0,Standard,Medium (40%),None (Paused)
+2026-04-21 23:39:10,Sad,89.9,Dim Cool,Low (20%),Calm / Slow
+2026-04-21 23:39:20,Neutral,91.4,Standard,Medium (40%),None (Paused)
+2026-04-21 23:39:30,Sad,99.3,Dim Cool,Low (20%),Calm / Slow
+2026-04-21 23:39:34,Neutral,48.4,Standard,Medium (40%),None (Paused)
+2026-04-21 23:39:40,Sad,80.4,Dim Cool,Low (20%),Calm / Slow
+2026-04-21 23:39:42,Neutral,46.8,Standard,Medium (40%),None (Paused)
+2026-04-21 23:39:48,Stressed,84.6,Soft Red Tint,High (100%),Relaxing / Ambient
+2026-04-21 23:39:50,Sad,83.7,Dim Cool,Low (20%),Calm / Slow
+2026-04-21 23:39:52,Neutral,42.2,Standard,Medium (40%),None (Paused)
+2026-04-21 23:39:56,Happy,100.0,Bright Warm,Medium (50%),Energetic / Upbeat
+2026-04-21 23:39:58,Stressed,100.0,Soft Red Tint,High (100%),Relaxing / Ambient
+2026-04-21 23:40:03,Sad,100.0,Dim Cool,Low (20%),Calm / Slow
+2026-04-21 23:40:06,Neutral,100.0,Standard,Medium (40%),None (Paused)
+2026-04-21 23:42:40,Neutral,58.4,Standard,Medium (40%),None (Paused)
+2026-04-21 23:42:58,Sad,81.3,Dim Cool,Low (20%),Calm / Slow
+2026-04-21 23:43:02,Neutral,54.1,Standard,Medium (40%),None (Paused)
+2026-04-21 23:43:18,Sad,85.6,Dim Cool,Low (20%),Calm / Slow
+2026-04-21 23:43:20,Neutral,59.6,Standard,Medium (40%),None (Paused)
+2026-04-21 23:43:24,Sad,89.5,Dim Cool,Low (20%),Calm / Slow
+2026-04-21 23:45:15,Neutral,45.6,Standard,Medium (40%),None (Paused)
+2026-04-21 23:45:17,Sad,86.2,Dim Cool,Low (20%),Calm / Slow
